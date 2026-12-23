@@ -23,7 +23,7 @@ The three banking systems are internal, so their code isn't public. Each one is 
 
 <p>
   <img src="./assets/work-gdt.jpg" width="49%" alt="GDT tax payment platform: four layers from the channels to the data, and about 100,000 transactions since go-live in late 2025.">
-  <img src="./assets/work-connect-hub.jpg" width="49%" alt="Connect Hub: a complaint and issue workflow across four teams; 12 weeks from mockup to production handover, 6 roles, 3 regulatory report types automated.">
+  <img src="./assets/work-connect-hub.jpg" width="49%" alt="Connect Hub: a complaint and issue workflow across four teams; 12 weeks from mockup to first production handover, 7 roles, 3 regulatory report types automated.">
 </p>
 <p>
   <img src="./assets/work-outward-cheque.jpg" width="49%" alt="Outward Cheque, a service in the bank's MIS portal: five steps from the branch to Operations and back, independent verification at each.">
@@ -35,11 +35,11 @@ Branch staff collect property, vehicle and land tax through the web application 
 <sub>Angular · C# / .NET · PostgreSQL · PL/pgSQL</sub>
 
 **Connect Hub** · lead developer · 2026<br>
-A bank-wide platform for customer complaints and issues. Any staff member raises a case, the owning department resolves it, the Call Centre verifies with the customer, and a central unit administers and reports. Issues carry their own deadlines in working or calendar days, and the central unit has a complaint dashboard and a full change history for audit. **12 weeks** from mockup to production handover, with six roles in one workflow and three regulatory report types automated.<br>
+A bank-wide platform for customer complaints and issues. Any staff member raises a case, the owning department resolves it, the Call Centre verifies with the customer, and a central unit administers and reports. The second release, live since December 2026, added customer issues with deadlines in working or calendar days, customer feedback, a short call evaluation when a complaint closes, second-person approval for corrections, a dashboard and a full change history for audit. **12 weeks** from mockup to the first production handover, with seven roles in one workflow today and three regulatory report types automated.<br>
 <sub>.NET 8 · Angular 18 · PostgreSQL · Docker · nginx</sub>
 
 **Outward Cheque** (MIS portal) · lead developer · in production<br>
-A service in the bank's live MIS portal, the internal platform that hosts a growing set of business services under one sign-in. Outward Cheque handles the cheques branches send out for clearing. A branch prepares and submits a batch, a second person verifies it, Operations accepts or rejects each cheque, and returns and cancellations go back to the branch until it confirms it has the cheque in hand. It runs inside the portal, using its sign-in, menus and branch permissions. Excel and PDF reports, a full audit history and workflow email.<br>
+A service in the bank's live MIS portal, the internal platform that hosts a growing set of business services under one sign-in. Outward Cheque handles the cheques branches send out for clearing. A branch prepares and submits a batch, with an edit lock so two people never change it at once. A second person verifies it, Operations accepts or rejects each cheque, and returns and cancellations go back to the branch until it confirms it has the cheque in hand. It runs inside the portal, using its sign-in, menus and branch permissions. Excel and PDF reports, a full audit history and workflow email.<br>
 <sub>.NET 8 · Angular 18 (module federation) · PostgreSQL · Docker</sub>
 
 **BuildNest** · personal project<br>
@@ -86,7 +86,7 @@ Six smaller open-source tools for everyday banking work. Each has a website that
 | **Frontend** | Angular · TypeScript · HTML & CSS · React · Vue / Nuxt |
 | **Backend** | C# · ASP.NET Core · Node.js / Express · REST APIs · JWT |
 | **Data** | PostgreSQL · PL/pgSQL · SQL · MySQL · Redis |
-| **Infrastructure** | Docker · Jenkins CI/CD · nginx · Linux / Ubuntu · Kubernetes |
+| **Infrastructure** | Docker · Jenkins CI/CD · nginx · Linux / Ubuntu · Kubernetes · Trivy · SonarQube |
 | **Production** | Monitoring · root-cause analysis · SIT / UAT · release support |
 
 ## How I work
